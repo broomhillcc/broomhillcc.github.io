@@ -18,6 +18,6 @@ Text: "11th of November"
 
 ##### Agenda & Minutes
 + [Agenda](/nov26.pdf)
-+ [Minutes] - Coming soon
++ [Minutes](/nov26m.pdf)
 
 ---
