@@ -14,3 +14,4 @@ Implementation of the new 20mph speed limits in Phase 4 (inclusive of Broomhill)
 The attached Briefing Note summarises the programme and includes maps of all the Phase 4 wards (Anderston / City / Yorkhill, Dennistoun, Garscadden / Scotstounhill, and Victoria Park), covering the proposed 575 streets or street sections that will change to a new 20mph speed limit. Physical copies are also available at Partick Library, Mitchell Library, Royston Library, Dennistoun Library, Whiteinch Library, and Knightswood Library.
 
 For further information on Glasgow’s 20mph Speed Limits Programme, visit the Council’s website: https://www.glasgow.gov.uk/20mph.
+(/GCC 20s Briefing Note Phase 4 - Community Councils.pdf)
